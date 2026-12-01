@@ -101,11 +101,14 @@ h2 { font-size: clamp(30px, 3.4vw, 40px); letter-spacing: -0.015em; line-height:
 .section-head p { margin: 0; color: var(--muted); font-size: 16px; }
 
 /* Projects */
+
 .project-list { border-top: 1px solid var(--line); }
 .project {
-  display: grid; grid-template-columns: 56px 1fr auto; gap: 24px; align-items: start;
+  display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: start;
   padding: 36px 0; border-bottom: 1px solid var(--line);
 }
+.project-number { display: none; }
+
 .project-number { font-family: var(--serif); font-size: 18px; color: var(--soft); padding-top: 4px; }
 .project-kind { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--accent); font-weight: 500; margin: 0 0 8px; }
 .project h3 { font-size: 26px; letter-spacing: -0.01em; margin-bottom: 10px; }
